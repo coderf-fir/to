@@ -1,0 +1,139 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+      font-family: 'Poppins', sans-serif;
+
+}
+.container{
+    min-height: 100vh;
+    background-color: black;
+    padding: 10px;
+
+
+}
+.to-do-list{
+    background-color: white;
+    max-width: 540px;
+    padding: 40px 30px 70px ; /* tahmich */
+    margin: 100px auto 20px;
+    border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(255, 255, 255, 0.8);
+        background: url(./a.jpg) center/cover;
+
+
+
+}
+.to-do-list .title img{
+    width: 30px;
+    margin: 10px;
+}
+.to-do-list .title{
+    display: flex;
+    align-items: center;
+    margin: 10px ; /* nafsel bin text wli tahto */
+}
+.to-do-list .row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+
+
+    
+
+}
+.to-do-list .row input{
+    border: none;
+    outline: none;
+    border-radius: 35px;
+    background-color: pink;
+    color: gray;
+    width: 80%; /* ydi 80% men row */
+    padding: 30px;
+    font-size: 17px ;
+    height: 5px;
+
+
+        box-shadow: 0 5px 15px rgba(255, 105, 180, 0.6);
+
+
+    
+
+
+}
+.to-do-list .row .btn{
+    background-color: aliceblue;
+    border: none;
+    padding: 12px 30px;
+    color: black;
+    border-radius: 35px;
+    cursor: pointer;
+    padding: 18px 40px ;
+    font-size: 20px;
+    font: bolder;
+
+
+
+
+        box-shadow: 0 5px 15px rgba(0, 162, 255, 0.6);
+
+
+    
+    
+
+}
+#task-list li {
+    list-style: none ;
+    font-size: 20px;
+    padding: 12px 50px;
+    position: relative;
+
+    
+}
+#task-list li span{
+    position: absolute;
+    right: 10px;
+    top: 12px;/* reglage ta3 setr */
+    cursor: pointer;
+    text-align: center;
+    font-size: 20px;
+
+
+
+}
+.to-do-list ul li::before{
+    content: "";
+    position: absolute;
+    width: 28px;
+    height: 25px;
+    top: 12px;
+    left: 8px;
+    cursor: pointer;
+
+    background: url("./unchecked\ \(2\).jpg") center/cover;
+}
+.to-do-list ul li.checked::before{
+    background: url("./checked\ \(2\).jpg") center/cover;
+
+
+     
+
+
+
+}
+
+.to-do-list ul li.checked{
+    text-decoration: line-through;
+
+    
+
+}
